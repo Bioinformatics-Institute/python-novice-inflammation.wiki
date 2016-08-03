@@ -76,5 +76,12 @@ Output:
 ```
 Out[12]: Seq('ATGGGTGGATTAAAAGGTAAGGGGAGGACCTTTCCTGGT', IUPACUnambiguousDNA())
 ```
+In BioPython, sequences are really a special type of *string*; a string is a list of characters. So this means we can use normal Python methods on the string. For example, we can get a particular letter in the string:
+```
+my_seq[0]
+Out[13]: 'A'
+```
+    How would we get the second letter? the eighth? Remember in python, numbering of positions in a string starts at 0!
+
 
 
