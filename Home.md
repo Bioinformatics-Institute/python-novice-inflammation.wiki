@@ -96,4 +96,7 @@ How many strings of two consecutive Cytosines are in the sequence?
 ```
 my_seq.count("CC")
 ```
-
+We can put these commands together to calculate the GC percentage of the sequence.
+```
+100 * float(my_seq.count("G") + my_seq.count("C")) / len(my_seq)
+```
