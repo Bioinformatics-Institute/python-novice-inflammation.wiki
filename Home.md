@@ -87,7 +87,7 @@ How long is the sequence? Let's use the len() method:
 ```
 len(my_seq)
 ```
-How many Adenines are in the sequence?
+How many Adenines are in the sequence? Let's use the count() method.
 
 ```
 my_seq.count("A")
