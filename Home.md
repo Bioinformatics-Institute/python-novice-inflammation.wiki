@@ -27,7 +27,16 @@ Now we are ready to install BioPython. Please enter the following in terminal, b
 ```
 easy_install -d /afs/ec.auckland.ac.nz/users/d/j/djon002/unixhome -f http://biopython.org/DIST/ biopython
 ```
-You'll see a bunch of installation messages, and BioPython will install (as long as you have an internet connection).
+You'll see a bunch of installation messages, some warnings (don't worry!) and BioPython will install (as long as you have an internet connection).
+Let's check BioPython is installed. In terminal, start iPython:
+```
+ipython
+```
+In iPython, type
+```
+import Bio
+```
+If you get an error message, something has gone wrong: please contact a helper. If there is no error message, BioPython is installed.
 That's it! Now BioPython can be used within iPython like any other Python module.
 
 **Important note**: If you want to rerun the BioPython part of this lab, you will need to re-set the PYTHONPATH variable every time, for every individual terminal window, before you go into iPython (there are ways to do this automatically but we won't get into that now). To do this, you'd use the same commands:
