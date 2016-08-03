@@ -38,14 +38,18 @@ import Bio
 ```
 If you get an error message, something has gone wrong: please contact a helper. If there is no error message, BioPython is installed.
 That's it! Now BioPython can be used within iPython like any other Python module.
+
 ---
+
 **Important note**: If you want to rerun the BioPython part of this lab, you will need to re-set the PYTHONPATH variable *every time, for every individual terminal window*, before you go into iPython (there are ways to do this automatically but we won't get into that now). To do this, you'd use the same commands:
 ```
 PYTHONPATH="/afs/ec.auckland.ac.nz/users/d/j/djon002/unixhome"
 export PYTHONPATH
 ```
 You **won't** need to completely re-install BioPython.
+
 ---
+
 ## Basic use of Biopython: DNA, RNA and protein sequences
 
 
