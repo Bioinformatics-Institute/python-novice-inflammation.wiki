@@ -60,9 +60,21 @@ Now we're in iPython, and can run Python commands. iPython also has a number of 
 Let's manually enter in a DNA sequence.
 ```
 from Bio.Seq import Seq
-my_seq = Seq("ATGGGTGGATTAAAAGGTAAGGGGAGGACCTTTCCTGGTC")
-
+my_seq = Seq("ATGGGTGGATTAAAAGGTAAGGGGAGGACCTTTCCTGGT")
 my_seq
+```
+Output:
+```
+Out[5]: Seq('ATGGGTGGATTAAAAGGTAAGGGGAGGACCTTTCCTGGT', Alphabet())
+```
+You'll notice that you have not set the alphabet. For all we know, this is actually a protein sequence that happens to be extremely rich in Alanine, Cysteine, Glycine and Threonine. Let's make sure that Biopython knows this is a DNA sequence and not a protein sequence.
+```
+my_seq = Seq("ATGGGTGGATTAAAAGGTAAGGGGAGGACCTTTCCTGGT", IUPAC.unambiguous_dna)
+my_seq
+```
+Output:
+```
+Out[12]: Seq('ATGGGTGGATTAAAAGGTAAGGGGAGGACCTTTCCTGGT', IUPACUnambiguousDNA())
 ```
 
 
