@@ -52,5 +52,17 @@ You **won't** need to completely re-install BioPython.
 
 ## Basic use of Biopython: DNA, RNA and protein sequences
 
+Make sure you're in a terminal where you've set the PYTHONPATH. If you're not already in iPython, enter iPython:
+```
+ipython
+```
+Now we're in iPython, and can run Python commands. iPython also has a number of extra commands to add functionality to Python, but running iPython or running Python is really the same. You could run all the commands in this tutorial in a normal python terminal (which you would enter by typing python in a terminal window).
+Let's manually enter in a DNA sequence.
+```
+from Bio.Seq import Seq
+my_seq = Seq("ATGGGTGGATTAAAAGGTAAGGGGAGGACCTTTCCTGGTC")
+
+my_seq
+```
 
 
