@@ -8,6 +8,28 @@ To see the total size of all the files in your home directory, you can open a te
 cd
 du -ch | grep total
 ```
-Here we are changing back to our home directory, and running a command that asks for disk usage in all directories, then piping this output to a command that searches for the line with the word "total" on it (which is all we are interested in at this point). As long as there is less than about 150MB of stuff in your home directory, you are OK. If there is more than 150MB, please remove unneccessary files or ask a helper what to do.
+Here we are changing back to our home directory, and running a command that asks for disk usage in all directories, then piping this output to a command that searches for the line with the word "total" on it (which is all we are interested in at this point). As long as there is less than about 150MB of stuff in your home directory, you are OK. If there is more than 150MB, please remove unnecessary files or ask a helper what to do.
+
+Let's check our home directory:
+```
+pwd
+```
+For me this produces an output like this:
+```
+/afs/ec.auckland.ac.nz/users/d/j/djon002/unixhome
+```
+Yours will obviously be different. Now we need to set a new variable so that BioPython can be installed correctly. Please enter the following in terminal, but **using your own home directory location, not mine**:
+```
+PYTHONPATH="/afs/ec.auckland.ac.nz/users/d/j/djon002/unixhome"
+export PYTHONPATH
+```
+Now we are ready to install BioPython. Please enter the following in terminal, but **using your own home directory location, not mine**:
+```
+easy_install -d /afs/ec.auckland.ac.nz/users/d/j/djon002/unixhome -f http://biopython.org/DIST/ biopython
+```
+You'll see a bunch of installation messages, and BioPython will install (as long as you have an internet connection).
+That's it! Now BioPython can be used within iPython like any other Python module.
+
+**Important note**: If you want to rerun the BioPython part of this lab, you will need to re-set the PYTHONPATH variable every time, for every individual terminal window, before you go into iPython (there are ways to do this automatically but we won't get into that now).
 
 
