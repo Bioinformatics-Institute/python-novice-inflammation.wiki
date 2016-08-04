@@ -165,3 +165,15 @@ my_protein_seq.reverse_complement()
 ```
 my_seq.back_transcribe()
 ```
+Let's look at an example of adding information to a method that quite significantly changes the outputs.
+We can translate our DNA sequence:
+```
+my_seq.translate()
+```
+No issues here. But what if this DNA sequence came from a mitochondria, which uses a different translation table, because mitochondria have a different set of tRNAs to the rest of the cell?
+
+```
+my_seq.translate(table="Vertebrate Mitochondrial")
+```
+Here we find that, if this really was a mitochondrial gene, it would have a stop codon in the middle of it! 
+
