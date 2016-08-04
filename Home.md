@@ -64,7 +64,9 @@ That's it! Now BioPython can be used within iPython like any other Python module
 
 ---
 
-## Basic use of Biopython: DNA, RNA and protein sequences
+## Basic use of Biopython I: the Seq object, string manipulation
+
+Much of this lab is derived from the excellent [BioPython tutorial and Cookbook](http://biopython.org/DIST/docs/tutorial/Tutorial.html)
 
 If you're not already in iPython, enter iPython:
 ```
@@ -83,19 +85,21 @@ Out[5]: Seq('ATGGGTGGATTAAAAGGTAAGGGGAGGACCTTTCCTGGT', Alphabet())
 ```
 You'll notice that you have not set the alphabet. For all we know, this is actually a protein sequence that happens to be extremely rich in Alanine, Cysteine, Glycine and Threonine. Let's make sure that Biopython knows this is a DNA sequence and not a protein sequence.
 ```
+from Bio.Alphabet import IUPAC
 my_seq = Seq("ATGGGTGGATTAAAAGGTAAGGGGAGGACCTTTCCTGGT", IUPAC.unambiguous_dna)
 my_seq
 ```
-Output:
-```
-Out[12]: Seq('ATGGGTGGATTAAAAGGTAAGGGGAGGACCTTTCCTGGT', IUPACUnambiguousDNA())
-```
 In BioPython, sequences are really a special type of *string*; a string is a list of characters. So this means we can use normal Python methods on the string. For example, we can get a particular letter in the string (or "access an element of the string"):
+
 ```
 my_seq[0]
 ```
-    How would we get the second letter? the eighth? Remember in python, numbering of positions in a string starts at 0!
 
+How would we get the second letter? the eighth? Remember in python, numbering of positions in a string starts at 0!
+Since this is a string, we can get a slice:
+```
+my_seq[2:12]
+```
 How long is the sequence? Let's use the len() method:
 
 ```
@@ -113,4 +117,31 @@ my_seq.count("CC")
 We can put these commands together to calculate the GC percentage of the sequence.
 ```
 100 * float(my_seq.count("G") + my_seq.count("C")) / len(my_seq)
+```
+Basically, anything you can do with normal Python strings, you can do with Seq objects.
+For example, you can add two sequences together (in this fake example the same sequence twice:
+```
+my_seq + my_seq
+```
+However, let's move on to methods that are specific to BioPython.
+
+---
+## Basic use of Biopython II: DNA, RNA and protein sequence methods
+
+BioPython includes a lot of methods that are only applicable to biological data.
+For example, we can transcribe, translate, complement, or reverse complement.
+
+Let's *transcribe* our DNA sequence into RNA.
+```
+my_seq.transcribe()
+```
+Notice how the alphabet has changed to "IUPACUnambiguousRNA", and that the Thymines are replaced by Uracils. This obviously mimics what happens to real DNA when it's transcribed into RNA.
+
+How can we mimic the entire process of turning a gene into a protein?
+```
+my_RNA_seq = my_seq.transcribe()
+my_RNA_seq
+
+my_protein_seq = my_RNA_seq.translate()
+my_protein_seq
 ```
