@@ -123,7 +123,8 @@ For example, you can add two sequences together (in this fake example the same s
 ```
 my_seq + my_seq
 ```
-However, let's move on to methods that are specific to BioPython.
+This only works for two Seq objects using the same alphabet (ie DNA and DNA, RNA and RNA).
+Let's move on to methods that are specific to BioPython.
 
 ---
 ## Basic use of Biopython II: DNA, RNA and protein sequence methods
@@ -144,4 +145,23 @@ my_RNA_seq
 
 my_protein_seq = my_RNA_seq.translate()
 my_protein_seq
+```
+We can perform simple operations to complement, or reverse complement sequences.
+```
+my_seq.complement()
+my_seq.reverse_complement()
+```
+To see a list of methods that can be run on my_seq, try typing
+```
+my_seq.
+```
+..and press TAB.
+Not all methods can be applied to all Seq objects, for reasons which are clear if you understand the biology.
+What happens when you try this?
+```
+my_protein_seq.reverse_complement()
+```
+..or this?
+```
+my_seq.back_transcribe()
 ```
