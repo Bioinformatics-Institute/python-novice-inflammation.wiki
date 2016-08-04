@@ -18,12 +18,18 @@ For me this produces an output like this:
 ```
 /afs/ec.auckland.ac.nz/users/d/j/djon002/unixhome
 ```
-Yours will obviously be different. Now we need to set a new variable so that BioPython can be installed correctly. Please enter the following in terminal, but **using your own home directory location, not mine**:
+Yours will obviously be different. Now we need to set a new variable so that BioPython can be installed correctly. Please enter the following in terminal:
+```
+cd  # Go back to your home directory if you are not already there
+touch .bashrc  # Make a hidden file configuration file called .bashrc, everything in this file will be run when you open a terminal
+nano .bashrc  # Open your new hidden file in nano
+```
+**While in nano**, enter the following two lines, **using your own home directory location, not mine**, and save the file using CNTRL-O :
 ```
 PYTHONPATH="/afs/ec.auckland.ac.nz/users/d/j/djon002/unixhome"
 export PYTHONPATH
 ```
-Now we are ready to install BioPython. Please enter the following in terminal, but **using your own home directory location, not mine**:
+This creates a hidden configuration file that tells the system that a part of Python (i.e. BioPython) is in the directory you specify. Now we are ready to install BioPython. Please enter the following in terminal, but **using your own home directory location, not mine**:
 ```
 easy_install -d /afs/ec.auckland.ac.nz/users/d/j/djon002/unixhome -f http://biopython.org/DIST/ biopython
 ```
@@ -38,15 +44,6 @@ import Bio
 ```
 If you get an error message, something has gone wrong: please contact a helper. If there is no error message, BioPython is installed.
 That's it! Now BioPython can be used within iPython like any other Python module.
-
----
-
-**Important note**: If you want to rerun the BioPython part of this lab, you will need to re-set the PYTHONPATH variable *every time, for every individual terminal window*, before you go into iPython (there are ways to do this automatically but we won't get into that now). To do this, you'd use the same commands:
-```
-PYTHONPATH="/afs/ec.auckland.ac.nz/users/d/j/djon002/unixhome"
-export PYTHONPATH
-```
-You **won't** need to completely re-install BioPython.
 
 ---
 
