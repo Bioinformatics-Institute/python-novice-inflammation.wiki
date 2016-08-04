@@ -53,7 +53,7 @@ That's it! Now BioPython can be used within iPython like any other Python module
 
 ## Basic use of Biopython: DNA, RNA and protein sequences
 
-Make sure you're in a terminal where you've set the PYTHONPATH. If you're not already in iPython, enter iPython:
+If you're not already in iPython, enter iPython:
 ```
 ipython
 ```
