@@ -7,11 +7,11 @@ Biopython is not initially installed, so we will need to do a bit of installatio
 
 Remember some useful tips for working in the terminal and ipython, and cutting and pasting:
 
-1.Remember to use Tab completion where appropriate.
-2.Remember to use the up and down keys to cycle through (and rerun if you want) previous commands.
-3.To paste text into terminal you can use CNTRL-SHIFT-V (not CNTRL-V like you are used to).
-4.A much simpler and faster way to cut and paste is to highlight the text, and press the middle mouse button (push down on the mouse wheel) when in terminal.
-5.Python uses indentation (tabs) to define things like loops. So, if you're cutting and pasting a python command in and it's not working, it's probably because the indentation isn't pasting across correctly. Try cutting and pasting *one line at a time* to avoid this issue.
+1. Remember to use Tab completion where appropriate.
+2. Remember to use the up and down keys to cycle through (and rerun if you want) previous commands.
+3. To paste text into terminal you can use CNTRL-SHIFT-V (not CNTRL-V like you are used to).
+4. A much simpler and faster way to cut and paste is to highlight the text, and press the middle mouse button (push down on the mouse wheel) when in terminal.
+5. Python uses indentation (tabs) to define things like loops. So, if you're cutting and pasting a python command in and it's not working, it's probably because the indentation isn't pasting across correctly. Try cutting and pasting *one line at a time* to avoid this issue.
 
 ---
 
