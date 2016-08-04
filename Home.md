@@ -24,12 +24,16 @@ cd  # Go back to your home directory if you are not already there
 touch .bashrc  # Make a hidden file configuration file called .bashrc, everything in this file will be run when you open a terminal
 nano .bashrc  # Open your new hidden file in nano
 ```
-**While in nano**, enter the following two lines, **using your own home directory location, not mine**, and save the file using CNTRL-O :
+**While in nano**, enter the following two lines, **using your own home directory location, not mine**, and save the file using CNTRL-O, then exit nano using CNTRL-X :
 ```
 PYTHONPATH="/afs/ec.auckland.ac.nz/users/d/j/djon002/unixhome"
 export PYTHONPATH
 ```
-This creates a hidden configuration file that tells the system that a part of Python (i.e. BioPython) is in the directory you specify. Now we are ready to install BioPython. Please enter the following in terminal, but **using your own home directory location, not mine**:
+This creates a hidden configuration file that tells the system that a part of Python (i.e. BioPython) is in the directory you specify. 
+
+Please **close your terminal and reopen another terminal**. This new terminal will look for the .bashrc file and apply the settings (and so will every terminal you open from now on).
+
+Now we are ready to install BioPython. Please enter the following in terminal, but **using your own home directory location, not mine**:
 ```
 easy_install -d /afs/ec.auckland.ac.nz/users/d/j/djon002/unixhome -f http://biopython.org/DIST/ biopython
 ```
