@@ -211,20 +211,31 @@ Here we find that, if this really was a mitochondrial gene, it would have a stop
 ```
 from Bio import Entrez
 from Bio import SeqIO
-Entrez.email = "A.N.Other@example.com"
+Entrez.email = "dan.jones@auckland.ac.nz"
 handle = Entrez.efetch(db="nucleotide", rettype="gb", retmode="text", id="6273291")
 seq_record = SeqIO.read(handle, "gb") #using "gb" as an alias for "genbank"
 handle.close()
-print("%s with %i features" % (seq_record.id, len(seq_record.features)))
 ```
+We've imported a single sequence record from Entrez, an online sequence database. Let's examine it:
+```
+seq_record
+```
+We can see it's a DNA sequence of a chloroplast gene.
+Finally, let's try importing a number of sequence records at once:
 
 ```
 from Bio import Entrez
 from Bio import SeqIO
-Entrez.email = "A.N.Other@example.com"
-handle = Entrez.efetch(db="nucleotide", rettype="gb", retmode="text",
+Entrez.email = "dan.jones@auckland.ac.nz"
+my_seq_list = Entrez.efetch(db="nucleotide", rettype="gb", retmode="text",
                        id="6273291,6273290,6273289")
-for seq_record in SeqIO.parse(handle, "gb"):
+
+```
+Here, we've imported a number of records (in this case three) and assigned them to the object "my_seq_list".
+We can use a loop to iterate over the list, and get out a bunch of information about each item in the list: the length of the sequence, the number of "features" (exons, start sites, etc) that are in the record, and the annotations associated with each item in the list.
+
+```
+for seq_record in SeqIO.parse(my_seq_list, "gb"):
     print("%s %s..." % (seq_record.id, seq_record.description[:50]))
     print("Sequence length %i, %i features, from: %s"
           % (len(seq_record), len(seq_record.features), seq_record.annotations["source"]))
