@@ -1,3 +1,27 @@
+## Python novice (from Software Carpentry)
+
+Let's go through some basic introductions to Python. We'll be using a part of the excellent [Software Carpentry](http://software-carpentry.org/) workshops.
+
+To get set up, let's download the workshop materials. As with the Shell lab, we'll grab a github repository, by opening a terminal and entering:
+
+```
+cd
+git clone https://github.com/Bioinformatics-Institute/python-novice-inflammation.git
+cd python-novice-inflammation/data
+```
+*Remember that you need to be in the python-novice-inflammation/data directory to correctly load the files you'll be working with.*
+
+Read the [Introduction](http://swcarpentry.github.io/python-novice-inflammation/).
+
+Then we'll spend until approximately 11.30 on:
+
+1. [Analysing Patient data](http://swcarpentry.github.io/python-novice-inflammation/01-numpy/)
+2. [Repeating actions with loops](http://swcarpentry.github.io/python-novice-inflammation/02-loop/)
+3. [Storing Multiple Values in Lists](http://swcarpentry.github.io/python-novice-inflammation/03-lists/)
+4. [Analyzing Data from Multiple Files](http://swcarpentry.github.io/python-novice-inflammation/04-files/)
+
+---
+
 ###Python-novice extension for BIOINF301: Biopython
 
 As an extension to the python novice workshop, we will install BioPython and use it to work with real biological data.
@@ -61,6 +85,9 @@ import Bio
 ```
 If you get an error message, something has gone wrong: please contact a helper. If there is no error message, BioPython is installed.
 That's it! Now BioPython can be used within iPython like any other Python module.
+
+
+
 
 ---
 
