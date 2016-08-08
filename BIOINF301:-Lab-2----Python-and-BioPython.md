@@ -23,7 +23,21 @@ cd python-novice-inflammation/data
 
 Read the [Introduction](http://swcarpentry.github.io/python-novice-inflammation/).
 
-Then we'll spend until approximately 12.00 on:
+We'll be using ipython instead of the Jupyter Notebook. Throughout this lab, to enter ipython and start typing Python or BioPython commands, simply enter
+```
+ipython
+```
+You'll see a different command line like this:
+```
+In [1]:
+```
+To exit ipython, you would enter
+```
+exit()
+```
+Which would take you back to the BASH command line.
+
+We'll spend until approximately 12.00 on:
 
 1. [Analysing Patient data](http://swcarpentry.github.io/python-novice-inflammation/01-numpy/)
 2. [Repeating actions with loops](http://swcarpentry.github.io/python-novice-inflammation/02-loop/)
