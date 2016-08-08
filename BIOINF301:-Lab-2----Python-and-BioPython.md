@@ -19,7 +19,7 @@ cd
 git clone https://github.com/Bioinformatics-Institute/python-novice-inflammation.git
 cd python-novice-inflammation/data
 ```
-**Remember that you need to be in the python-novice-inflammation/data directory to correctly load the files you'll be working with.**
+**Remember that you need to be in the python-novice-inflammation directory to correctly load the files you'll be working with.**
 
 Read the [Introduction](http://swcarpentry.github.io/python-novice-inflammation/).
 
@@ -42,6 +42,15 @@ We'll spend until approximately 12.00 on:
 1. [Analysing Patient data](http://swcarpentry.github.io/python-novice-inflammation/01-numpy/)
 2. [Repeating actions with loops](http://swcarpentry.github.io/python-novice-inflammation/02-loop/)
 3. [Storing Multiple Values in Lists](http://swcarpentry.github.io/python-novice-inflammation/03-lists/)
+
+Please note, in *4*, the command:
+```
+print(glob.glob('data/inflammation*.csv'))
+```
+should be
+```
+print(glob.glob('inflammation*.csv'))
+```
 4. [Analyzing Data from Multiple Files](http://swcarpentry.github.io/python-novice-inflammation/04-files/)
 
 Remember that the beige boxes are optional problems: **We don't have time to run these today**, but you're encouraged to come back and try these in your own time.
