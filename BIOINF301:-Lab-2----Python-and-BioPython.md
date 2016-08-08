@@ -241,19 +241,30 @@ Here we find that, if this really was a mitochondrial gene, it would have a stop
 
 ## Basic use of Biopython III: Importing data from Genbank
 
+Let's import a single record from Entrez. **Please use your own e-mail address here instead of mine.**
+We import the Entrez library (to allow us to access the database), and the SeqIO library (to allow us to translate "genbank" format sequence records into a BioPython object (the Seq object). Then, we import a single record into seq_record_handle; currently it's still in a format that BioPython can't use. So, we use SeqIO to convert seq_record_handle from "genbank" (or "gb") format into a BioPython Seq object.
+
 ```
 from Bio import Entrez
 from Bio import SeqIO
 Entrez.email = "dan.jones@auckland.ac.nz"
-handle = Entrez.efetch(db="nucleotide", rettype="gb", retmode="text", id="6273291")
-seq_record = SeqIO.read(handle, "gb") #using "gb" as an alias for "genbank"
-handle.close()
+seq_record_handle = Entrez.efetch(db="nucleotide", rettype="gb", retmode="text", id="6273291")
+seq_record = SeqIO.read(seq_record_handle, "gb") #using "gb" as an alias for "genbank"
+seq_record_handle.close()
 ```
 We've imported a single sequence record from Entrez, an online sequence database. Let's examine it:
 ```
 seq_record
 ```
 We can see it's a DNA sequence of a chloroplast gene.
+What methods can you run on the seq_record object? Try it out!
+
+```
+seq_record.
+
+``
+(and press TAB to see the list of possible methods).
+
 Finally, let's try importing a number of sequence records at once:
 
 ```
@@ -264,15 +275,16 @@ my_seq_list = Entrez.efetch(db="nucleotide", rettype="gb", retmode="text",
                        id="6273291,6273290,6273289")
 
 ```
-Here, we've imported a number of records (in this case three) and assigned them to the object "my_seq_list".
-We can use a loop to iterate over the list, and get out a bunch of information about each item in the list: the length of the sequence, the number of "features" (exons, start sites, etc) that are in the record, and where the record is from (ie what species or organelle type).
+Here, we've imported a number of records (in this case three) and assigned them to the object "my_seq_list". However, they have not been converted to BioPython Seq objects yet, so simply looking at "my_seq_list" won't show any useful information.
+
+We can use a loop to iterate over the list, and import each record in the list into a BioPython Seq object. Then, for each Seq object, we can get out a bunch of information about each Seq object: the sequence ID, the first 50 characters of the description, the length of the sequence, the number of "features" (exons, start sites, etc) that are in the record, and where the record is from (ie what species or organelle type).
 
 ```
 for seq_record in SeqIO.parse(my_seq_list, "gb"):
     print("%s %s..." % (seq_record.id, seq_record.description[:50]))
     print("Sequence length %i, %i features, from: %s"
           % (len(seq_record), len(seq_record.features), seq_record.annotations["source"]))
-handle.close()
+my_seq_list.close()
 ```
 Where are these sequence records from?
 How long are they?
