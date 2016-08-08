@@ -44,6 +44,8 @@ We'll spend until approximately 12.00 on:
 3. [Storing Multiple Values in Lists](http://swcarpentry.github.io/python-novice-inflammation/03-lists/)
 4. [Analyzing Data from Multiple Files](http://swcarpentry.github.io/python-novice-inflammation/04-files/)
 
+Remember that the beige boxes are optional problems: **We don't have time to run these today**, but you're encouraged to come back and try these in your own time.
+
 ---
 
 ###Python-novice extension for BIOINF301: Biopython
