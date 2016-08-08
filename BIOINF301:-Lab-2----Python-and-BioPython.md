@@ -2,6 +2,16 @@
 
 Let's go through some basic introductions to Python. We'll be using a part of the excellent [Software Carpentry](http://software-carpentry.org/) workshops.
 
+---
+
+Remember some useful tips for working in the terminal and ipython, and cutting and pasting:
+
+1. Remember to use Tab completion where appropriate.
+2. Remember to use the up and down keys to cycle through (and rerun if you want) previous commands.
+3. To paste text into terminal you can use CNTRL-SHIFT-V (not CNTRL-V like you are used to).
+4. A much simpler and faster way to cut and paste is to highlight the text, and press the middle mouse button (push down on the mouse wheel) when in terminal.
+5. Python uses indentation (tabs) to define things like loops. So, if you're cutting and pasting a python command in and it's not working, it's probably because the indentation isn't pasting across correctly. Try cutting and pasting *one line at a time* to avoid this issue.
+
 To get set up, let's download the workshop materials. As with the Shell lab, we'll grab a github repository, by opening a terminal and entering:
 
 ```
@@ -27,15 +37,6 @@ Then we'll spend until approximately 11.30 on:
 As an extension to the python novice workshop, we will install BioPython and use it to work with real biological data.
 Biopython is not initially installed, so we will need to do a bit of installation first. This will take up 70MB of your 250MB limit. For this reason, **if you have lots of stuff in your home directory, you'll need to clear some stuff out.** For most people this won't be a problem.
 
----
-
-Remember some useful tips for working in the terminal and ipython, and cutting and pasting:
-
-1. Remember to use Tab completion where appropriate.
-2. Remember to use the up and down keys to cycle through (and rerun if you want) previous commands.
-3. To paste text into terminal you can use CNTRL-SHIFT-V (not CNTRL-V like you are used to).
-4. A much simpler and faster way to cut and paste is to highlight the text, and press the middle mouse button (push down on the mouse wheel) when in terminal.
-5. Python uses indentation (tabs) to define things like loops. So, if you're cutting and pasting a python command in and it's not working, it's probably because the indentation isn't pasting across correctly. Try cutting and pasting *one line at a time* to avoid this issue.
 
 ---
 
