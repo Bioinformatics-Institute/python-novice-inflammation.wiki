@@ -19,7 +19,7 @@ cd
 git clone https://github.com/Bioinformatics-Institute/python-novice-inflammation.git
 cd python-novice-inflammation/data
 ```
-*Remember that you need to be in the python-novice-inflammation/data directory to correctly load the files you'll be working with.*
+**Remember that you need to be in the python-novice-inflammation/data directory to correctly load the files you'll be working with.**
 
 Read the [Introduction](http://swcarpentry.github.io/python-novice-inflammation/).
 
