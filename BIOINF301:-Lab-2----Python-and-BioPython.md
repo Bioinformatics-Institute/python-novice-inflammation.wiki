@@ -241,3 +241,14 @@ for seq_record in SeqIO.parse(my_seq_list, "gb"):
           % (len(seq_record), len(seq_record.features), seq_record.annotations["source"]))
 handle.close()
 ```
+Where are these sequence records from?
+How long are they?
+What is this gene and what does it do?
+
+---
+## You're done! Thanks for attending Lab 2 of BIOINF301.
+
+Remember that BioPython and Python are now installed and can be reused at any time, but only on the computers in the SBS basement computer lab (here).
+
+At 12.30, we'll release the assignment for Lab 2. This will be due in two weeks time (at 5pm on Monday the 22nd August).
+
