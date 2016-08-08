@@ -23,7 +23,7 @@ cd python-novice-inflammation/data
 
 Read the [Introduction](http://swcarpentry.github.io/python-novice-inflammation/).
 
-Then we'll spend until approximately 11.30 on:
+Then we'll spend until approximately 12.00 on:
 
 1. [Analysing Patient data](http://swcarpentry.github.io/python-novice-inflammation/01-numpy/)
 2. [Repeating actions with loops](http://swcarpentry.github.io/python-novice-inflammation/02-loop/)
@@ -34,9 +34,8 @@ Then we'll spend until approximately 11.30 on:
 
 ###Python-novice extension for BIOINF301: Biopython
 
-As an extension to the python novice workshop, we will install BioPython and use it to work with real biological data.
+At 12pm, as an extension to the python novice workshop, we will install BioPython and use it to work with real biological data.
 Biopython is not initially installed, so we will need to do a bit of installation first. This will take up 70MB of your 250MB limit. For this reason, **if you have lots of stuff in your home directory, you'll need to clear some stuff out.** For most people this won't be a problem.
-
 
 ---
 
@@ -204,4 +203,8 @@ No issues here. But what if this DNA sequence came from a mitochondria, which us
 my_seq.translate(table="Vertebrate Mitochondrial")
 ```
 Here we find that, if this really was a mitochondrial gene, it would have a stop codon in the middle of it! 
+
+---
+
+## Basic use of Biopython II: Importing data from Genbank
 
