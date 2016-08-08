@@ -43,6 +43,7 @@ We'll spend until approximately 12.00 on:
 2. [Repeating actions with loops](http://swcarpentry.github.io/python-novice-inflammation/02-loop/)
 3. [Storing Multiple Values in Lists](http://swcarpentry.github.io/python-novice-inflammation/03-lists/)
 4. [Analyzing Data from Multiple Files](http://swcarpentry.github.io/python-novice-inflammation/04-files/)
+
 Please note, when you get to *4*, the command:
 ```
 print(glob.glob('data/inflammation*.csv'))
