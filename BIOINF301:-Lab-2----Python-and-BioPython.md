@@ -232,7 +232,7 @@ my_seq_list = Entrez.efetch(db="nucleotide", rettype="gb", retmode="text",
 
 ```
 Here, we've imported a number of records (in this case three) and assigned them to the object "my_seq_list".
-We can use a loop to iterate over the list, and get out a bunch of information about each item in the list: the length of the sequence, the number of "features" (exons, start sites, etc) that are in the record, and the annotations associated with each item in the list.
+We can use a loop to iterate over the list, and get out a bunch of information about each item in the list: the length of the sequence, the number of "features" (exons, start sites, etc) that are in the record, and where the record is from (ie what species or organelle type).
 
 ```
 for seq_record in SeqIO.parse(my_seq_list, "gb"):
