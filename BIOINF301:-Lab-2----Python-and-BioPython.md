@@ -73,7 +73,7 @@ Biopython is not initially installed, so we will need to do a bit of installatio
 ---
 
 
-To see the total size of all the files in your home directory, you can open a terminal and run:
+To see the total size of all the files in your home directory, jump out to your BASH command line, and run:
 ```
 cd
 du -ch | grep total
