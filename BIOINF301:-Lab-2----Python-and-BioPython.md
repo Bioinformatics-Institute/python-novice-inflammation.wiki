@@ -261,7 +261,6 @@ What methods can you run on the seq_record object? Try it out!
 
 ```
 seq_record.
-
 ```
 (and press TAB to see the list of possible methods).
 
