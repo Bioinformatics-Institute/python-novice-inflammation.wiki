@@ -206,5 +206,27 @@ Here we find that, if this really was a mitochondrial gene, it would have a stop
 
 ---
 
-## Basic use of Biopython II: Importing data from Genbank
+## Basic use of Biopython III: Importing data from Genbank
 
+```
+from Bio import Entrez
+from Bio import SeqIO
+Entrez.email = "A.N.Other@example.com"
+handle = Entrez.efetch(db="nucleotide", rettype="gb", retmode="text", id="6273291")
+seq_record = SeqIO.read(handle, "gb") #using "gb" as an alias for "genbank"
+handle.close()
+print("%s with %i features" % (seq_record.id, len(seq_record.features)))
+```
+
+```
+from Bio import Entrez
+from Bio import SeqIO
+Entrez.email = "A.N.Other@example.com"
+handle = Entrez.efetch(db="nucleotide", rettype="gb", retmode="text",
+                       id="6273291,6273290,6273289")
+for seq_record in SeqIO.parse(handle, "gb"):
+    print("%s %s..." % (seq_record.id, seq_record.description[:50]))
+    print("Sequence length %i, %i features, from: %s"
+          % (len(seq_record), len(seq_record.features), seq_record.annotations["source"]))
+handle.close()
+```
