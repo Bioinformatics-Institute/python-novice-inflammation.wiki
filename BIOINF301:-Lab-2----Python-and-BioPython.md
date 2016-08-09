@@ -278,6 +278,8 @@ Here, we've imported a number of records (in this case three) and assigned them 
 
 We can use a loop to iterate over the list, and import each record in the list into a BioPython Seq object. Then, for each Seq object, we can get out a bunch of information about each Seq object: the sequence ID, the first 50 characters of the description, the length of the sequence, the number of "features" (exons, start sites, etc) that are in the record, and where the record is from (ie what species or organelle type).
 
+
+(Currently glitching on some computers: this section is not needed for the assignment, but I am working on it)
 ```
 for seq_record in SeqIO.parse(my_seq_list, "gb"):
     print("%s %s..." % (seq_record.id, seq_record.description[:50]))
